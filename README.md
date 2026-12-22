@@ -29,9 +29,9 @@ Machine vibration meter (mm/s), FFT spectrum, RPM tachometer & dB noise check.<b
 | Platform | How |
 | :--- | :--- |
 | **Android** | [Google Play](https://play.google.com/store/apps/details?id=com.DataChasky.DeskitoPulse) |
-| **Windows 10/11 (x64)** | [Download the portable ZIP](https://github.com/deskitoapp/pulse/releases/latest/download/DeskitoPulse-windows-x64-portable.zip) — unzip anywhere and run `DeskitoPulse.exe`. All versions and checksums: [Releases](https://github.com/deskitoapp/pulse/releases) |
+| **Windows 10/11 (x64)** | [Download the installer](https://github.com/deskitoapp/pulse/releases/latest/download/DeskitoPulse-windows-x64.msi) (recommended: for your user only, no administrator rights, Start menu entry) · [Portable ZIP](https://github.com/deskitoapp/pulse/releases/latest/download/DeskitoPulse-windows-x64-portable.zip) — unzip anywhere and run `Deskito Pulse.exe`. All versions and checksums: [Releases](https://github.com/deskitoapp/pulse/releases) |
 
-Updating on Windows: download the new ZIP and replace the folder. Your data lives in your user profile, not in the app folder. The Windows build is not code-signed yet: Windows may warn about an unknown publisher on first launch; compare the file with `SHA256SUMS` on the release page.
+Updating on Windows: run the new installer over the old one (or replace the folder of the portable ZIP). Your data lives in your user profile, not in the app folder, and stays when you update or uninstall. The Windows build is not code-signed yet: Windows may warn about an unknown publisher on first launch; compare the file with `SHA256SUMS` on the release page.
 
 ## What it does
 
