@@ -8,6 +8,8 @@ Machine vibration meter (mm/s), FFT spectrum, RPM tachometer & dB noise check.<b
 
 <p align="center">
 <a href="#download">Download</a> ·
+<a href="docs/guides/README.md">Guides</a> ·
+<a href="docs/faq.md">FAQ</a> ·
 <a href="#privacy">Privacy</a> ·
 <a href="https://www.deskito.app/en/pulse">Website</a> ·
 <a href="https://github.com/deskitoapp">More Deskito apps</a>
@@ -59,6 +61,15 @@ Rest your phone on the machine, tap Listen and within seconds get a clear readou
 - Note: quick field screening tool, not a replacement for calibrated or certified vibration analyzers.
 
 Part of the Deskito family: simple apps that work offline, with no account. Privacy: https://deskito.app/en/privacy/pulse
+
+## Guides
+
+- [How to check motor or pump vibration with your phone and read ISO zones](docs/guides/en/check-motor-or-pump-vibration-phone-read-iso.md)
+- [How to estimate machine RPM without a tachometer](docs/guides/en/estimate-machine-rpm-without-tachometer.md)
+
+All guides and languages: [docs/guides](docs/guides/README.md) · [FAQ](docs/faq.md)
+
+**Other languages:** [de-DE](docs/i18n/README.de-DE.md) · [es-ES](docs/i18n/README.es-ES.md) · [fr-FR](docs/i18n/README.fr-FR.md) · [id](docs/i18n/README.id.md) · [it-IT](docs/i18n/README.it-IT.md) · [nl-NL](docs/i18n/README.nl-NL.md) · [pl-PL](docs/i18n/README.pl-PL.md) · [pt-BR](docs/i18n/README.pt-BR.md) · [tr-TR](docs/i18n/README.tr-TR.md)
 
 ## Privacy
 
